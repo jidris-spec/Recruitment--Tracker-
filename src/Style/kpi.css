@@ -1,0 +1,31 @@
+.kpi-container {
+    max-width: 920px;
+    margin: 96px auto 0;   /* pushes below the AppBar; tweak (e.g., 72px/88px) */
+    padding: 0 16px;
+  }
+  
+  .kpi-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  }
+  
+  .kpi-table th, .kpi-table td {
+    padding: 14px 16px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .kpi-table thead th {
+    background: #5e2ca5;   /* your purple */
+    color: #fff;
+    font-weight: 600;
+  }
+  
+  .kpi-table tbody tr:last-child td {
+    border-bottom: none;
+  }
+  

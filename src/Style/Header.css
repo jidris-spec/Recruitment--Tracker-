@@ -1,0 +1,40 @@
+/* Apply border-box to everything */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif; 
+}
+
+.Header {
+  background-color: blueviolet;
+  color: #fff;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;  
+  align-items: center; 
+  border-radius: 4px;
+  margin: 10px 20px;
+  width: 100vw;
+
+}
+
+
+.Add-candidate-button {
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.Add-candidate-button:hover {
+  background-color: #45a049; /* slightly darker on hover */
+}
